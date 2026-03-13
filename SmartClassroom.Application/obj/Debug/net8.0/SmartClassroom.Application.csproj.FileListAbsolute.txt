@@ -1,0 +1,15 @@
+H:\New folder\SmartClassroom.Application\bin\Debug\net8.0\SmartClassroom.Application.deps.json
+H:\New folder\SmartClassroom.Application\bin\Debug\net8.0\SmartClassroom.Application.dll
+H:\New folder\SmartClassroom.Application\bin\Debug\net8.0\SmartClassroom.Application.pdb
+H:\New folder\SmartClassroom.Application\bin\Debug\net8.0\SmartClassroom.Domain.dll
+H:\New folder\SmartClassroom.Application\bin\Debug\net8.0\SmartClassroom.Domain.pdb
+H:\New folder\SmartClassroom.Application\obj\Debug\net8.0\SmartClassroom.Application.csproj.AssemblyReference.cache
+H:\New folder\SmartClassroom.Application\obj\Debug\net8.0\SmartClassroom.Application.GeneratedMSBuildEditorConfig.editorconfig
+H:\New folder\SmartClassroom.Application\obj\Debug\net8.0\SmartClassroom.Application.AssemblyInfoInputs.cache
+H:\New folder\SmartClassroom.Application\obj\Debug\net8.0\SmartClassroom.Application.AssemblyInfo.cs
+H:\New folder\SmartClassroom.Application\obj\Debug\net8.0\SmartClassroom.Application.csproj.CoreCompileInputs.cache
+H:\New folder\SmartClassroom.Application\obj\Debug\net8.0\SmartCla.1EA1F657.Up2Date
+H:\New folder\SmartClassroom.Application\obj\Debug\net8.0\SmartClassroom.Application.dll
+H:\New folder\SmartClassroom.Application\obj\Debug\net8.0\refint\SmartClassroom.Application.dll
+H:\New folder\SmartClassroom.Application\obj\Debug\net8.0\SmartClassroom.Application.pdb
+H:\New folder\SmartClassroom.Application\obj\Debug\net8.0\ref\SmartClassroom.Application.dll

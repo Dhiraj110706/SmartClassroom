@@ -1,0 +1,11 @@
+H:\New folder\SmartClassroom.Domain\bin\Debug\net8.0\SmartClassroom.Domain.deps.json
+H:\New folder\SmartClassroom.Domain\bin\Debug\net8.0\SmartClassroom.Domain.dll
+H:\New folder\SmartClassroom.Domain\bin\Debug\net8.0\SmartClassroom.Domain.pdb
+H:\New folder\SmartClassroom.Domain\obj\Debug\net8.0\SmartClassroom.Domain.GeneratedMSBuildEditorConfig.editorconfig
+H:\New folder\SmartClassroom.Domain\obj\Debug\net8.0\SmartClassroom.Domain.AssemblyInfoInputs.cache
+H:\New folder\SmartClassroom.Domain\obj\Debug\net8.0\SmartClassroom.Domain.AssemblyInfo.cs
+H:\New folder\SmartClassroom.Domain\obj\Debug\net8.0\SmartClassroom.Domain.csproj.CoreCompileInputs.cache
+H:\New folder\SmartClassroom.Domain\obj\Debug\net8.0\SmartClassroom.Domain.dll
+H:\New folder\SmartClassroom.Domain\obj\Debug\net8.0\refint\SmartClassroom.Domain.dll
+H:\New folder\SmartClassroom.Domain\obj\Debug\net8.0\SmartClassroom.Domain.pdb
+H:\New folder\SmartClassroom.Domain\obj\Debug\net8.0\ref\SmartClassroom.Domain.dll

@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "SmartClassroom.Domain/1.0.0": {
+        "runtime": {
+          "SmartClassroom.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "SmartClassroom.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
